@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/webapp/report/antigravity-site/static/css/main.f855e6bc.css",
+    "main.js": "/webapp/report/antigravity-site/static/js/main.a348760f.js",
+    "index.html": "/webapp/report/antigravity-site/index.html",
+    "main.f855e6bc.css.map": "/webapp/report/antigravity-site/static/css/main.f855e6bc.css.map",
+    "main.a348760f.js.map": "/webapp/report/antigravity-site/static/js/main.a348760f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.a348760f.js"
+  ]
+}
